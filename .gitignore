@@ -1,0 +1,48 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Database large files
+database/kaggle_data/*.csv
+database/*.zip
+database/kaggle_data/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Secrets - NEVER commit
+.env
+*.key
+*.pem
+config/secrets.yml
+
+# Logs
+*.log
+logs/
+
+# Node modules (if any at root)
+node_modules/
